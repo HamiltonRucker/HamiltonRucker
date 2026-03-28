@@ -1,8 +1,8 @@
 ---
 name: discovery
-description: Draft, review, and respond to civil litigation discovery including Interrogatories (ROGs), Requests for Production (RFPs), Requests for Admissions (RFAs), and Disclosures. Use when the user needs help with any aspect of civil litigation discovery.
-argument-hint: "[action] [type] — e.g., draft ROGs, respond RFPs, review RFAs"
-allowed-tools: Read, Glob, Grep, Bash, Write, Edit
+description: "EXAMPLE ONLY — Do not invoke. Reference template for building civil litigation discovery skills covering ROGs, RFPs, RFAs, and Disclosures."
+disable-model-invocation: true
+user-invocable: false
 ---
 
 # Civil Litigation Discovery Skill
